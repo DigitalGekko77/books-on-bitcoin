@@ -1,0 +1,35 @@
+{
+  "author": "Igor Komkov",
+  "manifest_version": 1,
+  "network": "bitcoin-mainnet",
+  "works": [
+    {
+      "block_hash": "000000000000000000018b172041f49be87cd641aa37a8c8d9a22dc77e0a8294",
+      "block_height": 961730,
+      "commit_txid": "d13f16c02314bacae7f5403e0c3199be81389e4264897513a19962bbb96f696a",
+      "content_length": 248539,
+      "content_sha256": "d741efb62db1693e5dd3f1cd46534c7bfa851a636d77becdc7f47c27502dba06",
+      "content_type": "text/html;charset=utf-8",
+      "content_url": "https://ordinals.com/content/35fe91433fa02ea03cf5e233fdf272eaf8e1cca43ae9fac0221328a68e86b0e9i0",
+      "inscription_id": "35fe91433fa02ea03cf5e233fdf272eaf8e1cca43ae9fac0221328a68e86b0e9i0",
+      "language": "ru",
+      "reveal_txid": "35fe91433fa02ea03cf5e233fdf272eaf8e1cca43ae9fac0221328a68e86b0e9",
+      "status": "confirmed",
+      "title": "Бес'смертные"
+    },
+    {
+      "block_hash": "00000000000000000000031625999da63cafa465637496da0ff26b6283802ee1",
+      "block_height": 961910,
+      "commit_txid": "bc023cef119855b77445345fe1cc074c72e09c9a8fff569ff08f9a6fe83f7e53",
+      "content_length": 803676,
+      "content_sha256": "245895a3c901ef44ce07942d2604c4ece82015769fa67825f89b0ceb950ac8cb",
+      "content_type": "text/html;charset=utf-8",
+      "content_url": "https://ordinals.com/content/10d108587b363de27b3653ee5e4fafa2b4bf85637f1190505c37ec44057c401bi0",
+      "inscription_id": "10d108587b363de27b3653ee5e4fafa2b4bf85637f1190505c37ec44057c401bi0",
+      "language": "ru",
+      "reveal_txid": "10d108587b363de27b3653ee5e4fafa2b4bf85637f1190505c37ec44057c401b",
+      "status": "confirmed",
+      "title": "Колыбель"
+    }
+  ]
+}
