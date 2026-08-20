@@ -68,6 +68,7 @@ same hash. See [verification guide](docs/verification.md).
 - [Russian Habr article](articles/habr-ru.md)
 - [English article and pitch](articles/english.md)
 - [Responsible outreach kit](outreach/submission-kit.md)
+- [Outreach status and anti-spam record](outreach/status.md)
 
 ## A careful first claim
 
